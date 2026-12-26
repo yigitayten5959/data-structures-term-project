@@ -1,0 +1,82 @@
+UNIVERSITY COURSE PLANNER - TEST RESULTS
+Timestamp: 2026-12-26T18:29:32.630596500
+Java: 21.0.13.1
+
+Test 1: Main curriculum dataset and both topological algorithms
+  [PASS] 30 courses loaded (actual 30)
+  [PASS] at least 40 prerequisites loaded (actual 57)
+  [PASS] no directed cycle in main curriculum
+  [PASS] algs4 Topological produces a valid order
+  [PASS] independent Kahn algorithm produces a valid order
+Test 2: Generated curricula of increasing size
+  [PASS] size 25: 25 courses, 45 prerequisites (>= 40)
+  [PASS] size 25: both algorithms return valid orders
+  [PASS] size 50: 50 courses, 90 prerequisites (>= 40)
+  [PASS] size 50: both algorithms return valid orders
+  [PASS] size 100: 100 courses, 180 prerequisites (>= 40)
+  [PASS] size 100: both algorithms return valid orders
+  [PASS] size 200: 200 courses, 360 prerequisites (>= 40)
+  [PASS] size 200: both algorithms return valid orders
+  [PASS] size 400: 400 courses, 720 prerequisites (>= 40)
+  [PASS] size 400: both algorithms return valid orders
+  [PASS] size 800: 800 courses, 1440 prerequisites (>= 40)
+  [PASS] size 800: both algorithms return valid orders
+Test 3: Add/remove courses and prerequisite relationships
+  [PASS] two prerequisite relationships added
+  [PASS] dependency count is 2
+  [PASS] prerequisite removed
+  [PASS] removing a course cascades to its dependent edges
+  [PASS] removed course no longer exists in the hash symbol table
+  [PASS] orders stay valid after edits
+Test 4: Input validation and duplicate keys
+  [PASS] duplicate course code (case-insensitive) -> Duplicate course code: CS101
+  [PASS] empty course code -> Course code cannot be empty.
+  [PASS] empty course title -> Course title cannot be empty.
+  [PASS] credits outside 1..12 -> Credits must be between 1 and 12.
+  [PASS] unknown prerequisite rejected
+  [PASS] unknown target course rejected
+  [PASS] self-loop rejected
+  [PASS] valid prerequisite accepted
+  [PASS] duplicate prerequisite rejected
+  [PASS] invalid operations left catalogue unchanged
+Test 5: Circular prerequisite detection (algs4 and independent Kahn)
+  [PASS] algs4 DirectedCycle names the cycle: [CYC103, CYC101, CYC102, CYC103]
+  [PASS] independent Kahn cycle reconstruction names the cycle: [CYC101, CYC102, CYC103, CYC101]
+  [PASS] DFS topological sort refuses cyclic graph
+  [PASS] Kahn cannot finish a cyclic graph
+  [PASS] null order is not a valid topological order
+  [PASS] cycle-breaking edge removed
+  [PASS] removing one edge restores a valid acyclic curriculum
+Test 6: Eligibility check based on completed courses
+  [PASS] MATH202 (no prerequisites) is eligible
+  [PASS] CS201 (needs CS101) is eligible
+  [PASS] MATH102 (needs MATH101) is eligible
+  [PASS] CS102 (needs MATH202) is not yet eligible
+  [PASS] CS202 (needs CS102, CS201, MATH202) is not eligible
+  [PASS] completed courses are not listed as eligible
+  [PASS] CS301 becomes eligible after CS202 and MATH201
+  [PASS] CS401 still blocked by CS301
+Test 7: Empty catalogue and disconnected components
+  [PASS] empty catalogue has an empty valid DFS order
+  [PASS] empty catalogue has an empty valid Kahn order
+  [PASS] empty catalogue has no eligible courses
+  [PASS] all disconnected courses are eligible with empty completed list
+  [PASS] disconnected catalogue has a valid Kahn order
+  [PASS] orders remain valid with disconnected component C and edge A -> B
+Test 8: Direct prerequisites, dependents and traversal orders
+  [PASS] CS202 has exactly 3 direct prerequisites
+  [PASS] dependents of CS301 include CS401 and CS402
+  [PASS] adjacency list shows outgoing dependencies: CS101      -> CS201, CS102
+  [PASS] DepthFirstOrder summary includes reverse postorder
+  [PASS] case-insensitive hash symbol table lookup works
+Test 9: CSV parsing errors
+  [PASS] malformed course line rejected with line number -> results\_bad_courses.csv:2 expected 3 columns (code,title,credits), got: CS101,Intro
+  [PASS] unknown course in prerequisite CSV rejected -> results\_bad_prereqs.csv:2 unknown course in dependency CS101 -> NO_SUCH_COURSE
+Test 10: Live editing keeps both algorithms consistent
+  [PASS] adding acyclic prerequisite succeeds without warning
+  [PASS] adding cycle-creating prerequisite warns with cycle: [CS202, CS301, CS411, CS101, CS201, CS202]
+  [PASS] both algorithms detect the newly created cycle
+  [PASS] cycle removed
+  [PASS] both algorithms recover to valid orders after cycle removal
+
+TOTAL: 66 passed, 0 failed

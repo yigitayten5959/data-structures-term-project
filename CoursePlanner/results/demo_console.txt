@@ -1,0 +1,371 @@
+﻿Loaded main curriculum: 30 courses, 57 prerequisite relationships.
+
+========== UNIVERSITY COURSE PLANNER ==========
+Dataset: 30 courses | 57 prerequisites
+1.  List all courses
+2.  Add a course
+3.  Remove a course
+4.  Define a prerequisite relationship (prerequisite -> course)
+5.  Remove a prerequisite relationship
+6.  Show direct prerequisites of a course
+7.  Show dependency relationships (adjacency list)
+8.  Generate valid course order (DFS / algs4 Topological)
+9.  Generate valid course order (Kahn / independent implementation)
+10. Compare DFS vs Kahn (validity and execution time)
+11. Detect circular prerequisites
+12. Check eligible courses (given completed courses)
+13. Load a different dataset
+14. Show DepthFirstOrder traversal summary
+15. Run test suite
+16. Run performance benchmark
+0.  Exit
+===============================================
+Choose an option: 
+=== All Courses ===
+  MATH101    Calculus I                       4 cr
+  MATH102    Calculus II                      4 cr
+  MATH201    Linear Algebra                   4 cr
+  MATH202    Discrete Mathematics             4 cr
+  PHYS101    Physics I                        4 cr
+  ENG101     Academic Writing                 3 cr
+  CS101      Introduction to Programming      4 cr
+  CS102      Data Structures                  4 cr
+  CS201      Object-Oriented Programming      4 cr
+  CS202      Algorithms I                     4 cr
+  CS203      Digital Logic                    4 cr
+  CS204      Computer Organization            4 cr
+  CS301      Algorithms II                    4 cr
+  CS302      Database Systems                 4 cr
+  CS303      Operating Systems                4 cr
+  CS304      Computer Networks                4 cr
+  CS305      Software Engineering             4 cr
+  CS306      Theory of Computation            4 cr
+  CS307      Web Technologies                 3 cr
+  CS308      Human-Computer Interaction       3 cr
+  CS401      Artificial Intelligence          4 cr
+  CS402      Machine Learning                 4 cr
+  CS403      Distributed Systems              4 cr
+  CS404      Computer Security                4 cr
+  CS405      Compiler Design                  4 cr
+  CS406      Data Mining                      4 cr
+  CS407      Cloud Computing                  3 cr
+  CS408      Computer Graphics                3 cr
+  CS409      Embedded Systems                 4 cr
+  CS410      Capstone Project                 4 cr
+
+========== UNIVERSITY COURSE PLANNER ==========
+Dataset: 30 courses | 57 prerequisites
+1.  List all courses
+2.  Add a course
+3.  Remove a course
+4.  Define a prerequisite relationship (prerequisite -> course)
+5.  Remove a prerequisite relationship
+6.  Show direct prerequisites of a course
+7.  Show dependency relationships (adjacency list)
+8.  Generate valid course order (DFS / algs4 Topological)
+9.  Generate valid course order (Kahn / independent implementation)
+10. Compare DFS vs Kahn (validity and execution time)
+11. Detect circular prerequisites
+12. Check eligible courses (given completed courses)
+13. Load a different dataset
+14. Show DepthFirstOrder traversal summary
+15. Run test suite
+16. Run performance benchmark
+0.  Exit
+===============================================
+Choose an option: Course code: 
+=== Direct prerequisites of CS202 ===
+  CS102 - Data Structures (4 cr)
+  CS201 - Object-Oriented Programming (4 cr)
+  MATH202 - Discrete Mathematics (4 cr)
+Courses that require it: CS301, CS303, CS306
+
+========== UNIVERSITY COURSE PLANNER ==========
+Dataset: 30 courses | 57 prerequisites
+1.  List all courses
+2.  Add a course
+3.  Remove a course
+4.  Define a prerequisite relationship (prerequisite -> course)
+5.  Remove a prerequisite relationship
+6.  Show direct prerequisites of a course
+7.  Show dependency relationships (adjacency list)
+8.  Generate valid course order (DFS / algs4 Topological)
+9.  Generate valid course order (Kahn / independent implementation)
+10. Compare DFS vs Kahn (validity and execution time)
+11. Detect circular prerequisites
+12. Check eligible courses (given completed courses)
+13. Load a different dataset
+14. Show DepthFirstOrder traversal summary
+15. Run test suite
+16. Run performance benchmark
+0.  Exit
+===============================================
+Choose an option: 
+=== Valid Course Order (DFS / algs4 Topological) ===
+   1. CS101
+   2. CS201
+   3. ENG101
+   4. MATH202
+   5. CS102
+   6. CS302
+   7. CS305
+   8. CS307
+   9. CS308
+  10. CS202
+  11. CS306
+  12. MATH101
+  13. MATH102
+  14. MATH201
+  15. CS301
+  16. CS401
+  17. CS402
+  18. CS406
+  19. PHYS101
+  20. CS203
+  21. CS204
+  22. CS303
+  23. CS304
+  24. CS403
+  25. CS404
+  26. CS410
+  27. CS407
+  28. CS405
+  29. CS408
+  30. CS409
+Valid: true | Time: 3.3682 ms
+
+========== UNIVERSITY COURSE PLANNER ==========
+Dataset: 30 courses | 57 prerequisites
+1.  List all courses
+2.  Add a course
+3.  Remove a course
+4.  Define a prerequisite relationship (prerequisite -> course)
+5.  Remove a prerequisite relationship
+6.  Show direct prerequisites of a course
+7.  Show dependency relationships (adjacency list)
+8.  Generate valid course order (DFS / algs4 Topological)
+9.  Generate valid course order (Kahn / independent implementation)
+10. Compare DFS vs Kahn (validity and execution time)
+11. Detect circular prerequisites
+12. Check eligible courses (given completed courses)
+13. Load a different dataset
+14. Show DepthFirstOrder traversal summary
+15. Run test suite
+16. Run performance benchmark
+0.  Exit
+===============================================
+Choose an option: 
+=== Valid Course Order (Kahn - independently implemented) ===
+   1. MATH101
+   2. MATH202
+   3. ENG101
+   4. CS101
+   5. PHYS101
+   6. MATH102
+   7. CS201
+   8. CS102
+   9. CS203
+  10. MATH201
+  11. CS307
+  12. CS302
+  13. CS202
+  14. CS204
+  15. CS305
+  16. CS306
+  17. CS301
+  18. CS408
+  19. CS303
+  20. CS308
+  21. CS405
+  22. CS401
+  23. CS409
+  24. CS304
+  25. CS402
+  26. CS404
+  27. CS403
+  28. CS406
+  29. CS407
+  30. CS410
+Valid: true | Time: 0.5029 ms
+
+========== UNIVERSITY COURSE PLANNER ==========
+Dataset: 30 courses | 57 prerequisites
+1.  List all courses
+2.  Add a course
+3.  Remove a course
+4.  Define a prerequisite relationship (prerequisite -> course)
+5.  Remove a prerequisite relationship
+6.  Show direct prerequisites of a course
+7.  Show dependency relationships (adjacency list)
+8.  Generate valid course order (DFS / algs4 Topological)
+9.  Generate valid course order (Kahn / independent implementation)
+10. Compare DFS vs Kahn (validity and execution time)
+11. Detect circular prerequisites
+12. Check eligible courses (given completed courses)
+13. Load a different dataset
+14. Show DepthFirstOrder traversal summary
+15. Run test suite
+16. Run performance benchmark
+0.  Exit
+===============================================
+Choose an option: 
+=== DFS (algs4 Topological) vs Kahn (independent) ===
+Courses: 30 | Prerequisites: 57
+DFS:  valid=true | 0.05400 ms
+Kahn: valid=true | 0.03120 ms
+DirectedCycle check: 0.01050 ms
+Orders identical: false (both are valid topological orders)
+DFS order:  CS101, CS201, ENG101, MATH202, CS102, CS302, CS305, CS307, CS308, CS202, CS306, MATH101, MATH102, MATH201, CS301, CS401, CS402, CS406, PHYS101, CS203, CS204, CS303, CS304, CS403, CS404, CS410, CS407, CS405, CS408, CS409
+Kahn order: MATH101, MATH202, ENG101, CS101, PHYS101, MATH102, CS201, CS102, CS203, MATH201, CS307, CS302, CS202, CS204, CS305, CS306, CS301, CS408, CS303, CS308, CS405, CS401, CS409, CS304, CS402, CS404, CS403, CS406, CS407, CS410
+Both algorithms run in O(V + E); see results/performance.csv for timings.
+
+========== UNIVERSITY COURSE PLANNER ==========
+Dataset: 30 courses | 57 prerequisites
+1.  List all courses
+2.  Add a course
+3.  Remove a course
+4.  Define a prerequisite relationship (prerequisite -> course)
+5.  Remove a prerequisite relationship
+6.  Show direct prerequisites of a course
+7.  Show dependency relationships (adjacency list)
+8.  Generate valid course order (DFS / algs4 Topological)
+9.  Generate valid course order (Kahn / independent implementation)
+10. Compare DFS vs Kahn (validity and execution time)
+11. Detect circular prerequisites
+12. Check eligible courses (given completed courses)
+13. Load a different dataset
+14. Show DepthFirstOrder traversal summary
+15. Run test suite
+16. Run performance benchmark
+0.  Exit
+===============================================
+Choose an option: Enter completed course codes (comma-separated, or press Enter for none): 
+=== Courses you are eligible to take ===
+  MATH102 - Calculus II (4 cr)
+  MATH202 - Discrete Mathematics (4 cr)
+  PHYS101 - Physics I (4 cr)
+  CS201 - Object-Oriented Programming (4 cr)
+Total eligible: 4
+
+========== UNIVERSITY COURSE PLANNER ==========
+Dataset: 30 courses | 57 prerequisites
+1.  List all courses
+2.  Add a course
+3.  Remove a course
+4.  Define a prerequisite relationship (prerequisite -> course)
+5.  Remove a prerequisite relationship
+6.  Show direct prerequisites of a course
+7.  Show dependency relationships (adjacency list)
+8.  Generate valid course order (DFS / algs4 Topological)
+9.  Generate valid course order (Kahn / independent implementation)
+10. Compare DFS vs Kahn (validity and execution time)
+11. Detect circular prerequisites
+12. Check eligible courses (given completed courses)
+13. Load a different dataset
+14. Show DepthFirstOrder traversal summary
+15. Run test suite
+16. Run performance benchmark
+0.  Exit
+===============================================
+Choose an option: 
+=== Load Dataset ===
+m = main curriculum | c = cyclic test dataset | g = generated size | p = custom CSV pair
+Choose dataset type: Loaded cyclic test dataset: 8 courses, 8 prerequisites.
+
+========== UNIVERSITY COURSE PLANNER ==========
+Dataset: 8 courses | 8 prerequisites
+1.  List all courses
+2.  Add a course
+3.  Remove a course
+4.  Define a prerequisite relationship (prerequisite -> course)
+5.  Remove a prerequisite relationship
+6.  Show direct prerequisites of a course
+7.  Show dependency relationships (adjacency list)
+8.  Generate valid course order (DFS / algs4 Topological)
+9.  Generate valid course order (Kahn / independent implementation)
+10. Compare DFS vs Kahn (validity and execution time)
+11. Detect circular prerequisites
+12. Check eligible courses (given completed courses)
+13. Load a different dataset
+14. Show DepthFirstOrder traversal summary
+15. Run test suite
+16. Run performance benchmark
+0.  Exit
+===============================================
+Choose an option: 
+=== Circular Prerequisite Detection ===
+Cycle found by algs4 DirectedCycle: CYC103 -> CYC101 -> CYC102 -> CYC103
+Cycle found by independent Kahn reconstruction: CYC101 -> CYC102 -> CYC103 -> CYC101
+Remove one of the listed prerequisite relationships to make the curriculum valid.
+
+========== UNIVERSITY COURSE PLANNER ==========
+Dataset: 8 courses | 8 prerequisites
+1.  List all courses
+2.  Add a course
+3.  Remove a course
+4.  Define a prerequisite relationship (prerequisite -> course)
+5.  Remove a prerequisite relationship
+6.  Show direct prerequisites of a course
+7.  Show dependency relationships (adjacency list)
+8.  Generate valid course order (DFS / algs4 Topological)
+9.  Generate valid course order (Kahn / independent implementation)
+10. Compare DFS vs Kahn (validity and execution time)
+11. Detect circular prerequisites
+12. Check eligible courses (given completed courses)
+13. Load a different dataset
+14. Show DepthFirstOrder traversal summary
+15. Run test suite
+16. Run performance benchmark
+0.  Exit
+===============================================
+Choose an option: 
+=== Valid Course Order (DFS / algs4 Topological) ===
+No valid order: circular prerequisites exist.
+  CYC103 -> CYC101 -> CYC102 -> CYC103
+
+========== UNIVERSITY COURSE PLANNER ==========
+Dataset: 8 courses | 8 prerequisites
+1.  List all courses
+2.  Add a course
+3.  Remove a course
+4.  Define a prerequisite relationship (prerequisite -> course)
+5.  Remove a prerequisite relationship
+6.  Show direct prerequisites of a course
+7.  Show dependency relationships (adjacency list)
+8.  Generate valid course order (DFS / algs4 Topological)
+9.  Generate valid course order (Kahn / independent implementation)
+10. Compare DFS vs Kahn (validity and execution time)
+11. Detect circular prerequisites
+12. Check eligible courses (given completed courses)
+13. Load a different dataset
+14. Show DepthFirstOrder traversal summary
+15. Run test suite
+16. Run performance benchmark
+0.  Exit
+===============================================
+Choose an option: 
+=== Valid Course Order (Kahn - independently implemented) ===
+No valid order: circular prerequisites exist.
+  CYC101 -> CYC102 -> CYC103 -> CYC101
+
+========== UNIVERSITY COURSE PLANNER ==========
+Dataset: 8 courses | 8 prerequisites
+1.  List all courses
+2.  Add a course
+3.  Remove a course
+4.  Define a prerequisite relationship (prerequisite -> course)
+5.  Remove a prerequisite relationship
+6.  Show direct prerequisites of a course
+7.  Show dependency relationships (adjacency list)
+8.  Generate valid course order (DFS / algs4 Topological)
+9.  Generate valid course order (Kahn / independent implementation)
+10. Compare DFS vs Kahn (validity and execution time)
+11. Detect circular prerequisites
+12. Check eligible courses (given completed courses)
+13. Load a different dataset
+14. Show DepthFirstOrder traversal summary
+15. Run test suite
+16. Run performance benchmark
+0.  Exit
+===============================================
+Choose an option: Goodbye!

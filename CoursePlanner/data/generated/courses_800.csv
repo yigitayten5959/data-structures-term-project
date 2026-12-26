@@ -1,0 +1,802 @@
+# Generated acyclic curriculum (800 courses, seed 20261227)
+code,title,credits
+CRS0001,Programming Fundamentals,3
+CRS0002,Discrete Mathematics,4
+CRS0003,Data Structures,3
+CRS0004,Linear Algebra,4
+CRS0005,Computer Organization,3
+CRS0006,Algorithms,4
+CRS0007,Operating Systems,3
+CRS0008,Database Systems,4
+CRS0009,Computer Networks,3
+CRS0010,Software Engineering,4
+CRS0011,Digital Logic,3
+CRS0012,Calculus,4
+CRS0013,Probability and Statistics,3
+CRS0014,Theory of Computation,4
+CRS0015,Web Technologies,3
+CRS0016,Human-Computer Interaction,4
+CRS0017,Artificial Intelligence,3
+CRS0018,Machine Learning,4
+CRS0019,Distributed Systems,3
+CRS0020,Computer Security,4
+CRS0021,Compiler Design,3
+CRS0022,Data Mining,4
+CRS0023,Cloud Computing,3
+CRS0024,Computer Graphics,4
+CRS0025,Embedded Systems,3
+CRS0026,Operating Systems Lab,4
+CRS0027,Algorithms Lab,3
+CRS0028,Network Administration,4
+CRS0029,Software Testing,3
+CRS0030,Systems Programming,4
+CRS0031,Information Retrieval,3
+CRS0032,Natural Language Processing,4
+CRS0033,Robotics,3
+CRS0034,Virtual Reality,4
+CRS0035,Cryptography,3
+CRS0036,Bioinformatics,4
+CRS0037,Parallel Computing,3
+CRS0038,Mobile Development,4
+CRS0039,Game Development,3
+CRS0040,Big Data Analytics,4
+CRS0041,Computer Vision,3
+CRS0042,Quantum Computing,4
+CRS0043,Database Administration,3
+CRS0044,Signal Processing,4
+CRS0045,Software Architecture,3
+CRS0046,Project Management,4
+CRS0047,Ethics in Computing,3
+CRS0048,Digital Electronics,4
+CRS0049,Microprocessors,3
+CRS0050,Programming Fundamentals 2,4
+CRS0051,Discrete Mathematics 2,3
+CRS0052,Data Structures 2,4
+CRS0053,Linear Algebra 2,3
+CRS0054,Computer Organization 2,4
+CRS0055,Algorithms 2,3
+CRS0056,Operating Systems 2,4
+CRS0057,Database Systems 2,3
+CRS0058,Computer Networks 2,4
+CRS0059,Software Engineering 2,3
+CRS0060,Digital Logic 2,4
+CRS0061,Calculus 2,3
+CRS0062,Probability and Statistics 2,4
+CRS0063,Theory of Computation 2,3
+CRS0064,Web Technologies 2,4
+CRS0065,Human-Computer Interaction 2,3
+CRS0066,Artificial Intelligence 2,4
+CRS0067,Machine Learning 2,3
+CRS0068,Distributed Systems 2,4
+CRS0069,Computer Security 2,3
+CRS0070,Compiler Design 2,4
+CRS0071,Data Mining 2,3
+CRS0072,Cloud Computing 2,4
+CRS0073,Computer Graphics 2,3
+CRS0074,Embedded Systems 2,4
+CRS0075,Operating Systems Lab 2,3
+CRS0076,Algorithms Lab 2,4
+CRS0077,Network Administration 2,3
+CRS0078,Software Testing 2,4
+CRS0079,Systems Programming 2,3
+CRS0080,Information Retrieval 2,4
+CRS0081,Natural Language Processing 2,3
+CRS0082,Robotics 2,4
+CRS0083,Virtual Reality 2,3
+CRS0084,Cryptography 2,4
+CRS0085,Bioinformatics 2,3
+CRS0086,Parallel Computing 2,4
+CRS0087,Mobile Development 2,3
+CRS0088,Game Development 2,4
+CRS0089,Big Data Analytics 2,3
+CRS0090,Computer Vision 2,4
+CRS0091,Quantum Computing 2,3
+CRS0092,Database Administration 2,4
+CRS0093,Signal Processing 2,3
+CRS0094,Software Architecture 2,4
+CRS0095,Project Management 2,3
+CRS0096,Ethics in Computing 2,4
+CRS0097,Digital Electronics 2,3
+CRS0098,Microprocessors 2,4
+CRS0099,Programming Fundamentals 3,3
+CRS0100,Discrete Mathematics 3,4
+CRS0101,Data Structures 3,3
+CRS0102,Linear Algebra 3,4
+CRS0103,Computer Organization 3,3
+CRS0104,Algorithms 3,4
+CRS0105,Operating Systems 3,3
+CRS0106,Database Systems 3,4
+CRS0107,Computer Networks 3,3
+CRS0108,Software Engineering 3,4
+CRS0109,Digital Logic 3,3
+CRS0110,Calculus 3,4
+CRS0111,Probability and Statistics 3,3
+CRS0112,Theory of Computation 3,4
+CRS0113,Web Technologies 3,3
+CRS0114,Human-Computer Interaction 3,4
+CRS0115,Artificial Intelligence 3,3
+CRS0116,Machine Learning 3,4
+CRS0117,Distributed Systems 3,3
+CRS0118,Computer Security 3,4
+CRS0119,Compiler Design 3,3
+CRS0120,Data Mining 3,4
+CRS0121,Cloud Computing 3,3
+CRS0122,Computer Graphics 3,4
+CRS0123,Embedded Systems 3,3
+CRS0124,Operating Systems Lab 3,4
+CRS0125,Algorithms Lab 3,3
+CRS0126,Network Administration 3,4
+CRS0127,Software Testing 3,3
+CRS0128,Systems Programming 3,4
+CRS0129,Information Retrieval 3,3
+CRS0130,Natural Language Processing 3,4
+CRS0131,Robotics 3,3
+CRS0132,Virtual Reality 3,4
+CRS0133,Cryptography 3,3
+CRS0134,Bioinformatics 3,4
+CRS0135,Parallel Computing 3,3
+CRS0136,Mobile Development 3,4
+CRS0137,Game Development 3,3
+CRS0138,Big Data Analytics 3,4
+CRS0139,Computer Vision 3,3
+CRS0140,Quantum Computing 3,4
+CRS0141,Database Administration 3,3
+CRS0142,Signal Processing 3,4
+CRS0143,Software Architecture 3,3
+CRS0144,Project Management 3,4
+CRS0145,Ethics in Computing 3,3
+CRS0146,Digital Electronics 3,4
+CRS0147,Microprocessors 3,3
+CRS0148,Programming Fundamentals 4,4
+CRS0149,Discrete Mathematics 4,3
+CRS0150,Data Structures 4,4
+CRS0151,Linear Algebra 4,3
+CRS0152,Computer Organization 4,4
+CRS0153,Algorithms 4,3
+CRS0154,Operating Systems 4,4
+CRS0155,Database Systems 4,3
+CRS0156,Computer Networks 4,4
+CRS0157,Software Engineering 4,3
+CRS0158,Digital Logic 4,4
+CRS0159,Calculus 4,3
+CRS0160,Probability and Statistics 4,4
+CRS0161,Theory of Computation 4,3
+CRS0162,Web Technologies 4,4
+CRS0163,Human-Computer Interaction 4,3
+CRS0164,Artificial Intelligence 4,4
+CRS0165,Machine Learning 4,3
+CRS0166,Distributed Systems 4,4
+CRS0167,Computer Security 4,3
+CRS0168,Compiler Design 4,4
+CRS0169,Data Mining 4,3
+CRS0170,Cloud Computing 4,4
+CRS0171,Computer Graphics 4,3
+CRS0172,Embedded Systems 4,4
+CRS0173,Operating Systems Lab 4,3
+CRS0174,Algorithms Lab 4,4
+CRS0175,Network Administration 4,3
+CRS0176,Software Testing 4,4
+CRS0177,Systems Programming 4,3
+CRS0178,Information Retrieval 4,4
+CRS0179,Natural Language Processing 4,3
+CRS0180,Robotics 4,4
+CRS0181,Virtual Reality 4,3
+CRS0182,Cryptography 4,4
+CRS0183,Bioinformatics 4,3
+CRS0184,Parallel Computing 4,4
+CRS0185,Mobile Development 4,3
+CRS0186,Game Development 4,4
+CRS0187,Big Data Analytics 4,3
+CRS0188,Computer Vision 4,4
+CRS0189,Quantum Computing 4,3
+CRS0190,Database Administration 4,4
+CRS0191,Signal Processing 4,3
+CRS0192,Software Architecture 4,4
+CRS0193,Project Management 4,3
+CRS0194,Ethics in Computing 4,4
+CRS0195,Digital Electronics 4,3
+CRS0196,Microprocessors 4,4
+CRS0197,Programming Fundamentals 5,3
+CRS0198,Discrete Mathematics 5,4
+CRS0199,Data Structures 5,3
+CRS0200,Linear Algebra 5,4
+CRS0201,Computer Organization 5,3
+CRS0202,Algorithms 5,4
+CRS0203,Operating Systems 5,3
+CRS0204,Database Systems 5,4
+CRS0205,Computer Networks 5,3
+CRS0206,Software Engineering 5,4
+CRS0207,Digital Logic 5,3
+CRS0208,Calculus 5,4
+CRS0209,Probability and Statistics 5,3
+CRS0210,Theory of Computation 5,4
+CRS0211,Web Technologies 5,3
+CRS0212,Human-Computer Interaction 5,4
+CRS0213,Artificial Intelligence 5,3
+CRS0214,Machine Learning 5,4
+CRS0215,Distributed Systems 5,3
+CRS0216,Computer Security 5,4
+CRS0217,Compiler Design 5,3
+CRS0218,Data Mining 5,4
+CRS0219,Cloud Computing 5,3
+CRS0220,Computer Graphics 5,4
+CRS0221,Embedded Systems 5,3
+CRS0222,Operating Systems Lab 5,4
+CRS0223,Algorithms Lab 5,3
+CRS0224,Network Administration 5,4
+CRS0225,Software Testing 5,3
+CRS0226,Systems Programming 5,4
+CRS0227,Information Retrieval 5,3
+CRS0228,Natural Language Processing 5,4
+CRS0229,Robotics 5,3
+CRS0230,Virtual Reality 5,4
+CRS0231,Cryptography 5,3
+CRS0232,Bioinformatics 5,4
+CRS0233,Parallel Computing 5,3
+CRS0234,Mobile Development 5,4
+CRS0235,Game Development 5,3
+CRS0236,Big Data Analytics 5,4
+CRS0237,Computer Vision 5,3
+CRS0238,Quantum Computing 5,4
+CRS0239,Database Administration 5,3
+CRS0240,Signal Processing 5,4
+CRS0241,Software Architecture 5,3
+CRS0242,Project Management 5,4
+CRS0243,Ethics in Computing 5,3
+CRS0244,Digital Electronics 5,4
+CRS0245,Microprocessors 5,3
+CRS0246,Programming Fundamentals 6,4
+CRS0247,Discrete Mathematics 6,3
+CRS0248,Data Structures 6,4
+CRS0249,Linear Algebra 6,3
+CRS0250,Computer Organization 6,4
+CRS0251,Algorithms 6,3
+CRS0252,Operating Systems 6,4
+CRS0253,Database Systems 6,3
+CRS0254,Computer Networks 6,4
+CRS0255,Software Engineering 6,3
+CRS0256,Digital Logic 6,4
+CRS0257,Calculus 6,3
+CRS0258,Probability and Statistics 6,4
+CRS0259,Theory of Computation 6,3
+CRS0260,Web Technologies 6,4
+CRS0261,Human-Computer Interaction 6,3
+CRS0262,Artificial Intelligence 6,4
+CRS0263,Machine Learning 6,3
+CRS0264,Distributed Systems 6,4
+CRS0265,Computer Security 6,3
+CRS0266,Compiler Design 6,4
+CRS0267,Data Mining 6,3
+CRS0268,Cloud Computing 6,4
+CRS0269,Computer Graphics 6,3
+CRS0270,Embedded Systems 6,4
+CRS0271,Operating Systems Lab 6,3
+CRS0272,Algorithms Lab 6,4
+CRS0273,Network Administration 6,3
+CRS0274,Software Testing 6,4
+CRS0275,Systems Programming 6,3
+CRS0276,Information Retrieval 6,4
+CRS0277,Natural Language Processing 6,3
+CRS0278,Robotics 6,4
+CRS0279,Virtual Reality 6,3
+CRS0280,Cryptography 6,4
+CRS0281,Bioinformatics 6,3
+CRS0282,Parallel Computing 6,4
+CRS0283,Mobile Development 6,3
+CRS0284,Game Development 6,4
+CRS0285,Big Data Analytics 6,3
+CRS0286,Computer Vision 6,4
+CRS0287,Quantum Computing 6,3
+CRS0288,Database Administration 6,4
+CRS0289,Signal Processing 6,3
+CRS0290,Software Architecture 6,4
+CRS0291,Project Management 6,3
+CRS0292,Ethics in Computing 6,4
+CRS0293,Digital Electronics 6,3
+CRS0294,Microprocessors 6,4
+CRS0295,Programming Fundamentals 7,3
+CRS0296,Discrete Mathematics 7,4
+CRS0297,Data Structures 7,3
+CRS0298,Linear Algebra 7,4
+CRS0299,Computer Organization 7,3
+CRS0300,Algorithms 7,4
+CRS0301,Operating Systems 7,3
+CRS0302,Database Systems 7,4
+CRS0303,Computer Networks 7,3
+CRS0304,Software Engineering 7,4
+CRS0305,Digital Logic 7,3
+CRS0306,Calculus 7,4
+CRS0307,Probability and Statistics 7,3
+CRS0308,Theory of Computation 7,4
+CRS0309,Web Technologies 7,3
+CRS0310,Human-Computer Interaction 7,4
+CRS0311,Artificial Intelligence 7,3
+CRS0312,Machine Learning 7,4
+CRS0313,Distributed Systems 7,3
+CRS0314,Computer Security 7,4
+CRS0315,Compiler Design 7,3
+CRS0316,Data Mining 7,4
+CRS0317,Cloud Computing 7,3
+CRS0318,Computer Graphics 7,4
+CRS0319,Embedded Systems 7,3
+CRS0320,Operating Systems Lab 7,4
+CRS0321,Algorithms Lab 7,3
+CRS0322,Network Administration 7,4
+CRS0323,Software Testing 7,3
+CRS0324,Systems Programming 7,4
+CRS0325,Information Retrieval 7,3
+CRS0326,Natural Language Processing 7,4
+CRS0327,Robotics 7,3
+CRS0328,Virtual Reality 7,4
+CRS0329,Cryptography 7,3
+CRS0330,Bioinformatics 7,4
+CRS0331,Parallel Computing 7,3
+CRS0332,Mobile Development 7,4
+CRS0333,Game Development 7,3
+CRS0334,Big Data Analytics 7,4
+CRS0335,Computer Vision 7,3
+CRS0336,Quantum Computing 7,4
+CRS0337,Database Administration 7,3
+CRS0338,Signal Processing 7,4
+CRS0339,Software Architecture 7,3
+CRS0340,Project Management 7,4
+CRS0341,Ethics in Computing 7,3
+CRS0342,Digital Electronics 7,4
+CRS0343,Microprocessors 7,3
+CRS0344,Programming Fundamentals 8,4
+CRS0345,Discrete Mathematics 8,3
+CRS0346,Data Structures 8,4
+CRS0347,Linear Algebra 8,3
+CRS0348,Computer Organization 8,4
+CRS0349,Algorithms 8,3
+CRS0350,Operating Systems 8,4
+CRS0351,Database Systems 8,3
+CRS0352,Computer Networks 8,4
+CRS0353,Software Engineering 8,3
+CRS0354,Digital Logic 8,4
+CRS0355,Calculus 8,3
+CRS0356,Probability and Statistics 8,4
+CRS0357,Theory of Computation 8,3
+CRS0358,Web Technologies 8,4
+CRS0359,Human-Computer Interaction 8,3
+CRS0360,Artificial Intelligence 8,4
+CRS0361,Machine Learning 8,3
+CRS0362,Distributed Systems 8,4
+CRS0363,Computer Security 8,3
+CRS0364,Compiler Design 8,4
+CRS0365,Data Mining 8,3
+CRS0366,Cloud Computing 8,4
+CRS0367,Computer Graphics 8,3
+CRS0368,Embedded Systems 8,4
+CRS0369,Operating Systems Lab 8,3
+CRS0370,Algorithms Lab 8,4
+CRS0371,Network Administration 8,3
+CRS0372,Software Testing 8,4
+CRS0373,Systems Programming 8,3
+CRS0374,Information Retrieval 8,4
+CRS0375,Natural Language Processing 8,3
+CRS0376,Robotics 8,4
+CRS0377,Virtual Reality 8,3
+CRS0378,Cryptography 8,4
+CRS0379,Bioinformatics 8,3
+CRS0380,Parallel Computing 8,4
+CRS0381,Mobile Development 8,3
+CRS0382,Game Development 8,4
+CRS0383,Big Data Analytics 8,3
+CRS0384,Computer Vision 8,4
+CRS0385,Quantum Computing 8,3
+CRS0386,Database Administration 8,4
+CRS0387,Signal Processing 8,3
+CRS0388,Software Architecture 8,4
+CRS0389,Project Management 8,3
+CRS0390,Ethics in Computing 8,4
+CRS0391,Digital Electronics 8,3
+CRS0392,Microprocessors 8,4
+CRS0393,Programming Fundamentals 9,3
+CRS0394,Discrete Mathematics 9,4
+CRS0395,Data Structures 9,3
+CRS0396,Linear Algebra 9,4
+CRS0397,Computer Organization 9,3
+CRS0398,Algorithms 9,4
+CRS0399,Operating Systems 9,3
+CRS0400,Database Systems 9,4
+CRS0401,Computer Networks 9,3
+CRS0402,Software Engineering 9,4
+CRS0403,Digital Logic 9,3
+CRS0404,Calculus 9,4
+CRS0405,Probability and Statistics 9,3
+CRS0406,Theory of Computation 9,4
+CRS0407,Web Technologies 9,3
+CRS0408,Human-Computer Interaction 9,4
+CRS0409,Artificial Intelligence 9,3
+CRS0410,Machine Learning 9,4
+CRS0411,Distributed Systems 9,3
+CRS0412,Computer Security 9,4
+CRS0413,Compiler Design 9,3
+CRS0414,Data Mining 9,4
+CRS0415,Cloud Computing 9,3
+CRS0416,Computer Graphics 9,4
+CRS0417,Embedded Systems 9,3
+CRS0418,Operating Systems Lab 9,4
+CRS0419,Algorithms Lab 9,3
+CRS0420,Network Administration 9,4
+CRS0421,Software Testing 9,3
+CRS0422,Systems Programming 9,4
+CRS0423,Information Retrieval 9,3
+CRS0424,Natural Language Processing 9,4
+CRS0425,Robotics 9,3
+CRS0426,Virtual Reality 9,4
+CRS0427,Cryptography 9,3
+CRS0428,Bioinformatics 9,4
+CRS0429,Parallel Computing 9,3
+CRS0430,Mobile Development 9,4
+CRS0431,Game Development 9,3
+CRS0432,Big Data Analytics 9,4
+CRS0433,Computer Vision 9,3
+CRS0434,Quantum Computing 9,4
+CRS0435,Database Administration 9,3
+CRS0436,Signal Processing 9,4
+CRS0437,Software Architecture 9,3
+CRS0438,Project Management 9,4
+CRS0439,Ethics in Computing 9,3
+CRS0440,Digital Electronics 9,4
+CRS0441,Microprocessors 9,3
+CRS0442,Programming Fundamentals 10,4
+CRS0443,Discrete Mathematics 10,3
+CRS0444,Data Structures 10,4
+CRS0445,Linear Algebra 10,3
+CRS0446,Computer Organization 10,4
+CRS0447,Algorithms 10,3
+CRS0448,Operating Systems 10,4
+CRS0449,Database Systems 10,3
+CRS0450,Computer Networks 10,4
+CRS0451,Software Engineering 10,3
+CRS0452,Digital Logic 10,4
+CRS0453,Calculus 10,3
+CRS0454,Probability and Statistics 10,4
+CRS0455,Theory of Computation 10,3
+CRS0456,Web Technologies 10,4
+CRS0457,Human-Computer Interaction 10,3
+CRS0458,Artificial Intelligence 10,4
+CRS0459,Machine Learning 10,3
+CRS0460,Distributed Systems 10,4
+CRS0461,Computer Security 10,3
+CRS0462,Compiler Design 10,4
+CRS0463,Data Mining 10,3
+CRS0464,Cloud Computing 10,4
+CRS0465,Computer Graphics 10,3
+CRS0466,Embedded Systems 10,4
+CRS0467,Operating Systems Lab 10,3
+CRS0468,Algorithms Lab 10,4
+CRS0469,Network Administration 10,3
+CRS0470,Software Testing 10,4
+CRS0471,Systems Programming 10,3
+CRS0472,Information Retrieval 10,4
+CRS0473,Natural Language Processing 10,3
+CRS0474,Robotics 10,4
+CRS0475,Virtual Reality 10,3
+CRS0476,Cryptography 10,4
+CRS0477,Bioinformatics 10,3
+CRS0478,Parallel Computing 10,4
+CRS0479,Mobile Development 10,3
+CRS0480,Game Development 10,4
+CRS0481,Big Data Analytics 10,3
+CRS0482,Computer Vision 10,4
+CRS0483,Quantum Computing 10,3
+CRS0484,Database Administration 10,4
+CRS0485,Signal Processing 10,3
+CRS0486,Software Architecture 10,4
+CRS0487,Project Management 10,3
+CRS0488,Ethics in Computing 10,4
+CRS0489,Digital Electronics 10,3
+CRS0490,Microprocessors 10,4
+CRS0491,Programming Fundamentals 11,3
+CRS0492,Discrete Mathematics 11,4
+CRS0493,Data Structures 11,3
+CRS0494,Linear Algebra 11,4
+CRS0495,Computer Organization 11,3
+CRS0496,Algorithms 11,4
+CRS0497,Operating Systems 11,3
+CRS0498,Database Systems 11,4
+CRS0499,Computer Networks 11,3
+CRS0500,Software Engineering 11,4
+CRS0501,Digital Logic 11,3
+CRS0502,Calculus 11,4
+CRS0503,Probability and Statistics 11,3
+CRS0504,Theory of Computation 11,4
+CRS0505,Web Technologies 11,3
+CRS0506,Human-Computer Interaction 11,4
+CRS0507,Artificial Intelligence 11,3
+CRS0508,Machine Learning 11,4
+CRS0509,Distributed Systems 11,3
+CRS0510,Computer Security 11,4
+CRS0511,Compiler Design 11,3
+CRS0512,Data Mining 11,4
+CRS0513,Cloud Computing 11,3
+CRS0514,Computer Graphics 11,4
+CRS0515,Embedded Systems 11,3
+CRS0516,Operating Systems Lab 11,4
+CRS0517,Algorithms Lab 11,3
+CRS0518,Network Administration 11,4
+CRS0519,Software Testing 11,3
+CRS0520,Systems Programming 11,4
+CRS0521,Information Retrieval 11,3
+CRS0522,Natural Language Processing 11,4
+CRS0523,Robotics 11,3
+CRS0524,Virtual Reality 11,4
+CRS0525,Cryptography 11,3
+CRS0526,Bioinformatics 11,4
+CRS0527,Parallel Computing 11,3
+CRS0528,Mobile Development 11,4
+CRS0529,Game Development 11,3
+CRS0530,Big Data Analytics 11,4
+CRS0531,Computer Vision 11,3
+CRS0532,Quantum Computing 11,4
+CRS0533,Database Administration 11,3
+CRS0534,Signal Processing 11,4
+CRS0535,Software Architecture 11,3
+CRS0536,Project Management 11,4
+CRS0537,Ethics in Computing 11,3
+CRS0538,Digital Electronics 11,4
+CRS0539,Microprocessors 11,3
+CRS0540,Programming Fundamentals 12,4
+CRS0541,Discrete Mathematics 12,3
+CRS0542,Data Structures 12,4
+CRS0543,Linear Algebra 12,3
+CRS0544,Computer Organization 12,4
+CRS0545,Algorithms 12,3
+CRS0546,Operating Systems 12,4
+CRS0547,Database Systems 12,3
+CRS0548,Computer Networks 12,4
+CRS0549,Software Engineering 12,3
+CRS0550,Digital Logic 12,4
+CRS0551,Calculus 12,3
+CRS0552,Probability and Statistics 12,4
+CRS0553,Theory of Computation 12,3
+CRS0554,Web Technologies 12,4
+CRS0555,Human-Computer Interaction 12,3
+CRS0556,Artificial Intelligence 12,4
+CRS0557,Machine Learning 12,3
+CRS0558,Distributed Systems 12,4
+CRS0559,Computer Security 12,3
+CRS0560,Compiler Design 12,4
+CRS0561,Data Mining 12,3
+CRS0562,Cloud Computing 12,4
+CRS0563,Computer Graphics 12,3
+CRS0564,Embedded Systems 12,4
+CRS0565,Operating Systems Lab 12,3
+CRS0566,Algorithms Lab 12,4
+CRS0567,Network Administration 12,3
+CRS0568,Software Testing 12,4
+CRS0569,Systems Programming 12,3
+CRS0570,Information Retrieval 12,4
+CRS0571,Natural Language Processing 12,3
+CRS0572,Robotics 12,4
+CRS0573,Virtual Reality 12,3
+CRS0574,Cryptography 12,4
+CRS0575,Bioinformatics 12,3
+CRS0576,Parallel Computing 12,4
+CRS0577,Mobile Development 12,3
+CRS0578,Game Development 12,4
+CRS0579,Big Data Analytics 12,3
+CRS0580,Computer Vision 12,4
+CRS0581,Quantum Computing 12,3
+CRS0582,Database Administration 12,4
+CRS0583,Signal Processing 12,3
+CRS0584,Software Architecture 12,4
+CRS0585,Project Management 12,3
+CRS0586,Ethics in Computing 12,4
+CRS0587,Digital Electronics 12,3
+CRS0588,Microprocessors 12,4
+CRS0589,Programming Fundamentals 13,3
+CRS0590,Discrete Mathematics 13,4
+CRS0591,Data Structures 13,3
+CRS0592,Linear Algebra 13,4
+CRS0593,Computer Organization 13,3
+CRS0594,Algorithms 13,4
+CRS0595,Operating Systems 13,3
+CRS0596,Database Systems 13,4
+CRS0597,Computer Networks 13,3
+CRS0598,Software Engineering 13,4
+CRS0599,Digital Logic 13,3
+CRS0600,Calculus 13,4
+CRS0601,Probability and Statistics 13,3
+CRS0602,Theory of Computation 13,4
+CRS0603,Web Technologies 13,3
+CRS0604,Human-Computer Interaction 13,4
+CRS0605,Artificial Intelligence 13,3
+CRS0606,Machine Learning 13,4
+CRS0607,Distributed Systems 13,3
+CRS0608,Computer Security 13,4
+CRS0609,Compiler Design 13,3
+CRS0610,Data Mining 13,4
+CRS0611,Cloud Computing 13,3
+CRS0612,Computer Graphics 13,4
+CRS0613,Embedded Systems 13,3
+CRS0614,Operating Systems Lab 13,4
+CRS0615,Algorithms Lab 13,3
+CRS0616,Network Administration 13,4
+CRS0617,Software Testing 13,3
+CRS0618,Systems Programming 13,4
+CRS0619,Information Retrieval 13,3
+CRS0620,Natural Language Processing 13,4
+CRS0621,Robotics 13,3
+CRS0622,Virtual Reality 13,4
+CRS0623,Cryptography 13,3
+CRS0624,Bioinformatics 13,4
+CRS0625,Parallel Computing 13,3
+CRS0626,Mobile Development 13,4
+CRS0627,Game Development 13,3
+CRS0628,Big Data Analytics 13,4
+CRS0629,Computer Vision 13,3
+CRS0630,Quantum Computing 13,4
+CRS0631,Database Administration 13,3
+CRS0632,Signal Processing 13,4
+CRS0633,Software Architecture 13,3
+CRS0634,Project Management 13,4
+CRS0635,Ethics in Computing 13,3
+CRS0636,Digital Electronics 13,4
+CRS0637,Microprocessors 13,3
+CRS0638,Programming Fundamentals 14,4
+CRS0639,Discrete Mathematics 14,3
+CRS0640,Data Structures 14,4
+CRS0641,Linear Algebra 14,3
+CRS0642,Computer Organization 14,4
+CRS0643,Algorithms 14,3
+CRS0644,Operating Systems 14,4
+CRS0645,Database Systems 14,3
+CRS0646,Computer Networks 14,4
+CRS0647,Software Engineering 14,3
+CRS0648,Digital Logic 14,4
+CRS0649,Calculus 14,3
+CRS0650,Probability and Statistics 14,4
+CRS0651,Theory of Computation 14,3
+CRS0652,Web Technologies 14,4
+CRS0653,Human-Computer Interaction 14,3
+CRS0654,Artificial Intelligence 14,4
+CRS0655,Machine Learning 14,3
+CRS0656,Distributed Systems 14,4
+CRS0657,Computer Security 14,3
+CRS0658,Compiler Design 14,4
+CRS0659,Data Mining 14,3
+CRS0660,Cloud Computing 14,4
+CRS0661,Computer Graphics 14,3
+CRS0662,Embedded Systems 14,4
+CRS0663,Operating Systems Lab 14,3
+CRS0664,Algorithms Lab 14,4
+CRS0665,Network Administration 14,3
+CRS0666,Software Testing 14,4
+CRS0667,Systems Programming 14,3
+CRS0668,Information Retrieval 14,4
+CRS0669,Natural Language Processing 14,3
+CRS0670,Robotics 14,4
+CRS0671,Virtual Reality 14,3
+CRS0672,Cryptography 14,4
+CRS0673,Bioinformatics 14,3
+CRS0674,Parallel Computing 14,4
+CRS0675,Mobile Development 14,3
+CRS0676,Game Development 14,4
+CRS0677,Big Data Analytics 14,3
+CRS0678,Computer Vision 14,4
+CRS0679,Quantum Computing 14,3
+CRS0680,Database Administration 14,4
+CRS0681,Signal Processing 14,3
+CRS0682,Software Architecture 14,4
+CRS0683,Project Management 14,3
+CRS0684,Ethics in Computing 14,4
+CRS0685,Digital Electronics 14,3
+CRS0686,Microprocessors 14,4
+CRS0687,Programming Fundamentals 15,3
+CRS0688,Discrete Mathematics 15,4
+CRS0689,Data Structures 15,3
+CRS0690,Linear Algebra 15,4
+CRS0691,Computer Organization 15,3
+CRS0692,Algorithms 15,4
+CRS0693,Operating Systems 15,3
+CRS0694,Database Systems 15,4
+CRS0695,Computer Networks 15,3
+CRS0696,Software Engineering 15,4
+CRS0697,Digital Logic 15,3
+CRS0698,Calculus 15,4
+CRS0699,Probability and Statistics 15,3
+CRS0700,Theory of Computation 15,4
+CRS0701,Web Technologies 15,3
+CRS0702,Human-Computer Interaction 15,4
+CRS0703,Artificial Intelligence 15,3
+CRS0704,Machine Learning 15,4
+CRS0705,Distributed Systems 15,3
+CRS0706,Computer Security 15,4
+CRS0707,Compiler Design 15,3
+CRS0708,Data Mining 15,4
+CRS0709,Cloud Computing 15,3
+CRS0710,Computer Graphics 15,4
+CRS0711,Embedded Systems 15,3
+CRS0712,Operating Systems Lab 15,4
+CRS0713,Algorithms Lab 15,3
+CRS0714,Network Administration 15,4
+CRS0715,Software Testing 15,3
+CRS0716,Systems Programming 15,4
+CRS0717,Information Retrieval 15,3
+CRS0718,Natural Language Processing 15,4
+CRS0719,Robotics 15,3
+CRS0720,Virtual Reality 15,4
+CRS0721,Cryptography 15,3
+CRS0722,Bioinformatics 15,4
+CRS0723,Parallel Computing 15,3
+CRS0724,Mobile Development 15,4
+CRS0725,Game Development 15,3
+CRS0726,Big Data Analytics 15,4
+CRS0727,Computer Vision 15,3
+CRS0728,Quantum Computing 15,4
+CRS0729,Database Administration 15,3
+CRS0730,Signal Processing 15,4
+CRS0731,Software Architecture 15,3
+CRS0732,Project Management 15,4
+CRS0733,Ethics in Computing 15,3
+CRS0734,Digital Electronics 15,4
+CRS0735,Microprocessors 15,3
+CRS0736,Programming Fundamentals 16,4
+CRS0737,Discrete Mathematics 16,3
+CRS0738,Data Structures 16,4
+CRS0739,Linear Algebra 16,3
+CRS0740,Computer Organization 16,4
+CRS0741,Algorithms 16,3
+CRS0742,Operating Systems 16,4
+CRS0743,Database Systems 16,3
+CRS0744,Computer Networks 16,4
+CRS0745,Software Engineering 16,3
+CRS0746,Digital Logic 16,4
+CRS0747,Calculus 16,3
+CRS0748,Probability and Statistics 16,4
+CRS0749,Theory of Computation 16,3
+CRS0750,Web Technologies 16,4
+CRS0751,Human-Computer Interaction 16,3
+CRS0752,Artificial Intelligence 16,4
+CRS0753,Machine Learning 16,3
+CRS0754,Distributed Systems 16,4
+CRS0755,Computer Security 16,3
+CRS0756,Compiler Design 16,4
+CRS0757,Data Mining 16,3
+CRS0758,Cloud Computing 16,4
+CRS0759,Computer Graphics 16,3
+CRS0760,Embedded Systems 16,4
+CRS0761,Operating Systems Lab 16,3
+CRS0762,Algorithms Lab 16,4
+CRS0763,Network Administration 16,3
+CRS0764,Software Testing 16,4
+CRS0765,Systems Programming 16,3
+CRS0766,Information Retrieval 16,4
+CRS0767,Natural Language Processing 16,3
+CRS0768,Robotics 16,4
+CRS0769,Virtual Reality 16,3
+CRS0770,Cryptography 16,4
+CRS0771,Bioinformatics 16,3
+CRS0772,Parallel Computing 16,4
+CRS0773,Mobile Development 16,3
+CRS0774,Game Development 16,4
+CRS0775,Big Data Analytics 16,3
+CRS0776,Computer Vision 16,4
+CRS0777,Quantum Computing 16,3
+CRS0778,Database Administration 16,4
+CRS0779,Signal Processing 16,3
+CRS0780,Software Architecture 16,4
+CRS0781,Project Management 16,3
+CRS0782,Ethics in Computing 16,4
+CRS0783,Digital Electronics 16,3
+CRS0784,Microprocessors 16,4
+CRS0785,Programming Fundamentals 17,3
+CRS0786,Discrete Mathematics 17,4
+CRS0787,Data Structures 17,3
+CRS0788,Linear Algebra 17,4
+CRS0789,Computer Organization 17,3
+CRS0790,Algorithms 17,4
+CRS0791,Operating Systems 17,3
+CRS0792,Database Systems 17,4
+CRS0793,Computer Networks 17,3
+CRS0794,Software Engineering 17,4
+CRS0795,Digital Logic 17,3
+CRS0796,Calculus 17,4
+CRS0797,Probability and Statistics 17,3
+CRS0798,Theory of Computation 17,4
+CRS0799,Web Technologies 17,3
+CRS0800,Human-Computer Interaction 17,4

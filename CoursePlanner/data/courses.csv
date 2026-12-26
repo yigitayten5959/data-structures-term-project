@@ -1,0 +1,33 @@
+# Main curriculum dataset (30 courses, simulated Computer Science BSc curriculum)
+# Format: code,title,credits
+code,title,credits
+MATH101,Calculus I,4
+MATH102,Calculus II,4
+MATH201,Linear Algebra,4
+MATH202,Discrete Mathematics,4
+PHYS101,Physics I,4
+ENG101,Academic Writing,3
+CS101,Introduction to Programming,4
+CS102,Data Structures,4
+CS201,Object-Oriented Programming,4
+CS202,Algorithms I,4
+CS203,Digital Logic,4
+CS204,Computer Organization,4
+CS301,Algorithms II,4
+CS302,Database Systems,4
+CS303,Operating Systems,4
+CS304,Computer Networks,4
+CS305,Software Engineering,4
+CS306,Theory of Computation,4
+CS307,Web Technologies,3
+CS308,Human-Computer Interaction,3
+CS401,Artificial Intelligence,4
+CS402,Machine Learning,4
+CS403,Distributed Systems,4
+CS404,Computer Security,4
+CS405,Compiler Design,4
+CS406,Data Mining,4
+CS407,Cloud Computing,3
+CS408,Computer Graphics,3
+CS409,Embedded Systems,4
+CS410,Capstone Project,4

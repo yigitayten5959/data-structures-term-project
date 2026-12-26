@@ -1,0 +1,132 @@
+@startuml University Course Planner - UML Class Diagram
+
+skinparam classAttributeIconSize 0
+skinparam linetype ortho
+
+package "courseplanner" {
+
+  class Course <<immutable>> {
+    - code : String
+    - title : String
+    - credits : int
+    + Course(code : String, title : String, credits : int)
+    + {static} normaliseCode(code : String) : String
+    + getCode() : String
+    + getTitle() : String
+    + getCredits() : int
+    + compareTo(other : Course) : int
+  }
+
+  class CourseCatalog {
+    - courses : ArrayList<Course>
+    - dependencies : ArrayList<Dependency>
+    - codeToIndex : SeparateChainingHashST<String, Integer>
+    - indexToCode : String[]
+    - digraph : Digraph
+    + addCourse(code, title, credits) : Course
+    + removeCourse(code) : boolean
+    + addPrerequisite(from, to) : AddPrerequisiteResult
+    + removePrerequisite(from, to) : boolean
+    + prerequisitesOf(code) : List<Course>
+    + dependentsOf(code) : List<Course>
+    + dependencyAdjacencyList() : String
+    + eligibleCourses(completed : Collection<String>) : List<Course>
+    + topologicalOrderDFS() : List<Course>
+    + topologicalOrderKahn() : KahnResult
+    + directedCycleNames() : List<String>
+    + depthFirstOrderSummary() : String
+    + isValidTopologicalOrder(order) : boolean
+    + loadFromCsv(courses, prerequisites) : void
+    - rebuild() : void
+    - findCycleAmongRemaining(indegree) : List<String>
+    - dfsForCycle(...) : List<String>
+  }
+
+  class "CourseCatalog.Dependency" as Dependency <<static nested>> {
+    - from : String
+    - to : String
+    + getFrom() : String
+    + getTo() : String
+  }
+
+  class "CourseCatalog.KahnResult" as KahnResult <<static nested>> {
+    - order : List<Course>
+    - cycle : List<String>
+    + getOrder() : List<Course>
+    + getCycle() : List<String>
+    + hasCycle() : boolean
+  }
+
+  class "CourseCatalog.AddPrerequisiteResult" as AddResult <<static nested>> {
+    - added : boolean
+    - message : String
+    - cycle : List<String>
+    + isAdded() : boolean
+    + getMessage() : String
+    + getCycle() : List<String>
+  }
+
+  class DatasetLoader <<utility>> {
+    + {static} load(courses, prerequisites) : CourseCatalog
+    + {static} loadMain() : CourseCatalog
+    + {static} loadCyclic() : CourseCatalog
+    + {static} loadGenerated(size) : CourseCatalog
+  }
+
+  class Main <<entry point>> {
+    + {static} main(args : String[]) : void
+    - printMenu(catalog) : void
+    - addCourseMenu(catalog) : void
+    - compareMenu(catalog) : void
+    - eligibilityMenu(catalog) : void
+    - loadDatasetMenu(catalog) : CourseCatalog
+  }
+
+  class DataGenerator <<utility>> {
+    + {static} DEFAULT_SIZES : int[]
+    + {static} generate(courseCount, seed) : GeneratedCurriculum
+    + {static} writeCurriculum(data, courses, prereqs) : void
+    + {static} writeCyclicCurriculum(dir) : void
+    + {static} main(args) : void
+  }
+
+  class TestSuite <<tests>> {
+    + {static} run() : int
+    - testMainDataset() : void
+    - testGeneratedDatasetSizes() : void
+    - testCycleDetection() : void
+    - testEligibility() : void
+  }
+
+  class PerformanceBenchmark <<benchmark>> {
+    + {static} run() : List<Row>
+    - measure(name, catalog) : Row
+  }
+
+  package "edu.princeton.cs.algs4 (external library)" {
+    class Digraph
+    class "SeparateChainingHashST<K,V>" as HashST
+    class Topological
+    class DepthFirstOrder
+    class DirectedCycle
+    class "Queue<E>" as Queue
+  }
+
+  CourseCatalog "1" *-- "0..*" Course : contains
+  CourseCatalog "1" *-- "0..*" Dependency : contains
+  CourseCatalog "1" --> "1" Digraph : rebuilds >
+  CourseCatalog "1" --> "1" HashST : maps code -> index
+  CourseCatalog ..> Topological : DFS order
+  CourseCatalog ..> DepthFirstOrder : traversals
+  CourseCatalog ..> DirectedCycle : cycle detection
+  CourseCatalog ..> Queue : Kahn queue
+  CourseCatalog ..> KahnResult : returns
+  CourseCatalog ..> AddResult : returns
+  Main --> CourseCatalog : uses
+  DatasetLoader ..> CourseCatalog : creates
+  DataGenerator ..> CourseCatalog : generates CSV for
+  TestSuite ..> CourseCatalog : tests
+  PerformanceBenchmark ..> CourseCatalog : measures
+}
+
+@enduml

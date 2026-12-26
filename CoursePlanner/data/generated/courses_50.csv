@@ -1,0 +1,52 @@
+# Generated acyclic curriculum (50 courses, seed 20261227)
+code,title,credits
+CRS0001,Programming Fundamentals,3
+CRS0002,Discrete Mathematics,4
+CRS0003,Data Structures,3
+CRS0004,Linear Algebra,4
+CRS0005,Computer Organization,3
+CRS0006,Algorithms,4
+CRS0007,Operating Systems,3
+CRS0008,Database Systems,4
+CRS0009,Computer Networks,3
+CRS0010,Software Engineering,4
+CRS0011,Digital Logic,3
+CRS0012,Calculus,4
+CRS0013,Probability and Statistics,3
+CRS0014,Theory of Computation,4
+CRS0015,Web Technologies,3
+CRS0016,Human-Computer Interaction,4
+CRS0017,Artificial Intelligence,3
+CRS0018,Machine Learning,4
+CRS0019,Distributed Systems,3
+CRS0020,Computer Security,4
+CRS0021,Compiler Design,3
+CRS0022,Data Mining,4
+CRS0023,Cloud Computing,3
+CRS0024,Computer Graphics,4
+CRS0025,Embedded Systems,3
+CRS0026,Operating Systems Lab,4
+CRS0027,Algorithms Lab,3
+CRS0028,Network Administration,4
+CRS0029,Software Testing,3
+CRS0030,Systems Programming,4
+CRS0031,Information Retrieval,3
+CRS0032,Natural Language Processing,4
+CRS0033,Robotics,3
+CRS0034,Virtual Reality,4
+CRS0035,Cryptography,3
+CRS0036,Bioinformatics,4
+CRS0037,Parallel Computing,3
+CRS0038,Mobile Development,4
+CRS0039,Game Development,3
+CRS0040,Big Data Analytics,4
+CRS0041,Computer Vision,3
+CRS0042,Quantum Computing,4
+CRS0043,Database Administration,3
+CRS0044,Signal Processing,4
+CRS0045,Software Architecture,3
+CRS0046,Project Management,4
+CRS0047,Ethics in Computing,3
+CRS0048,Digital Electronics,4
+CRS0049,Microprocessors,3
+CRS0050,Programming Fundamentals 2,4

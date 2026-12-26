@@ -1,0 +1,27 @@
+# Generated acyclic curriculum (25 courses, seed 20261227)
+code,title,credits
+CRS0001,Programming Fundamentals,3
+CRS0002,Discrete Mathematics,4
+CRS0003,Data Structures,3
+CRS0004,Linear Algebra,4
+CRS0005,Computer Organization,3
+CRS0006,Algorithms,4
+CRS0007,Operating Systems,3
+CRS0008,Database Systems,4
+CRS0009,Computer Networks,3
+CRS0010,Software Engineering,4
+CRS0011,Digital Logic,3
+CRS0012,Calculus,4
+CRS0013,Probability and Statistics,3
+CRS0014,Theory of Computation,4
+CRS0015,Web Technologies,3
+CRS0016,Human-Computer Interaction,4
+CRS0017,Artificial Intelligence,3
+CRS0018,Machine Learning,4
+CRS0019,Distributed Systems,3
+CRS0020,Computer Security,4
+CRS0021,Compiler Design,3
+CRS0022,Data Mining,4
+CRS0023,Cloud Computing,3
+CRS0024,Computer Graphics,4
+CRS0025,Embedded Systems,3

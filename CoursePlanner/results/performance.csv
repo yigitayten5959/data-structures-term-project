@@ -1,0 +1,8 @@
+Dataset,V (courses),E (prerequisites),Repeats,DFS Topological avg (ms),Kahn avg (ms),DirectedCycle avg (ms),DFS valid,Kahn valid,Same order
+main curriculum,30,57,30,0.02512,0.01836,0.00270,true,true,false
+generated 25,25,45,30,0.01139,0.01131,0.00150,true,true,false
+generated 50,50,90,30,0.01396,0.01614,0.00144,true,true,false
+generated 100,100,180,30,0.02448,0.01136,0.00278,true,true,false
+generated 200,200,360,15,0.04410,0.02558,0.00292,true,true,false
+generated 400,400,720,15,0.04961,0.04415,0.00465,true,true,false
+generated 800,800,1440,10,0.11788,0.09072,0.01269,true,true,false
